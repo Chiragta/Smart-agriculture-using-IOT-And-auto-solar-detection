@@ -1,0 +1,1 @@
+# Smart-agriculture-using-IOT-And-auto-solar-detection
